@@ -6,8 +6,7 @@ using namespace std;
 
 void reverse(char a[], int l) {
     char temp;
-    int j;
-    for (j = 0; j < l / 2; j++) {
+    for (int j = 0; j < l / 2; j++) {
         temp = a[j];
         a[j] = a[l - 1 - j];
         a[l - 1 - j] = temp;
