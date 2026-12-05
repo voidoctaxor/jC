@@ -4,8 +4,7 @@ using namespace std;
 //error?!
 
 int main() {
-    float arr[100],x;
-    int n;
+    int arr[100], n, x;
 
     cout << "ENTER LIMIT OF ARRAY : ";
     cin >> n;
