@@ -4,13 +4,13 @@ using namespace std;
 //error?!
 
 int main() {
-    int arr[100], n, x, i;
+    int arr[100], n, x;
 
     cout << "ENTER LIMIT OF ARRAY : ";
     cin >> n;
 
     cout << "ENTER ELEMENTS IN ARRAY : ";
-    for(i = 0; i < n; i++ ) {
+    for(int i = 0; i < n; i++ ) {
         cin >> arr[i];
     }
 
@@ -50,3 +50,4 @@ int main() {
 
     return 0;
 }
+    
