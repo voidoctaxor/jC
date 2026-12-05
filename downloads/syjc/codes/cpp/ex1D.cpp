@@ -10,12 +10,12 @@ int main() {
     cin >> n;
     cout << "ENTER THE ELEMENTS OF ARRAY : " ;
     for(int i = 0; i < n; i++) {
-        cin >> arr[i];
+        cin >> p[i];
     }
     for(int i = 0; i < n; i++) {
-        cout << "THE ELEMENT AT arr[" << i << "] : " << arr[i] << " ,IT'S LOCATION IS : " << &arr[i] << " AND IT'S SIZE IS : " << sizeof(arr[i]) << endl;
+        cout << "THE ELEMENT AT arr[" << i << "] : " << p[i] << " ,IT'S LOCATION IS : " << &p[i] << " AND IT'S SIZE IS : " << sizeof(p[i]) << endl;
         //octaxor
-        sum+=arr[i];
+        sum+=p[i];
         cout << "SUM OF ELEMENTS SO FAR IS : " << sum << " AND IT'S LOCATION " << &sum << endl;
     }
     cout << "TOTAL SUM : " << sum << endl;
