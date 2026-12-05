@@ -40,8 +40,8 @@ int main() {
     cout << "\nINVERSE VALUE\n" << endl;
     r.inverse();
     r.print();
-    
+
     cout << "\nAMAN DINESH YADAV" << endl;
-    
+
     return 0;
 }
