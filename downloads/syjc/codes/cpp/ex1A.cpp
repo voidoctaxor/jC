@@ -4,8 +4,7 @@ using namespace std;
 //error?!
 
 int main() {
-    float arr[10], temp;
-    int n, i, j;
+    int arr[10], i, j, n, temp;
     cout << "ENTER THE NUMBER OF ELEMENTS : " ;
     cin >> n;
     cout << "ENTER THE ARRAY ELEMENTS : ";
@@ -41,3 +40,4 @@ int main() {
     cout << "\nAMAN DINESH YADAV" << endl;
     return 0;
 }
+    
