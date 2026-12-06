@@ -10,11 +10,11 @@ public:
         a=x;
         b=y;
     }
-    float convert() {
+    double convert() {
         c = a / b ;
         return c;
     }
-    float inverse() {
+    double inverse() {
         float temp;
         temp = a;
         a = b;
