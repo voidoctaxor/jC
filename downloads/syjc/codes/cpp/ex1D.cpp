@@ -4,7 +4,8 @@ using namespace std;
 //error?!
 
 int main() {
-    int arr[100], n, *p, sum = 0;
+    double arr[100], *p, sum = 0;
+    int n;
     p = arr;
     cout << "ENTER HOW MANY NUMBERS : " ;
     cin >> n;
