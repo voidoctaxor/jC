@@ -14,7 +14,7 @@ int main() {
         cin >> p[i];
     }
     for(int i = 0; i < n; i++) {
-        cout << "THE ELEMENT AT arr[" << i << "] : " << p[i] << " ,IT'S LOCATION IS : " << &p[i] << " AND IT'S SIZE IS : " << sizeof(p[i]) << " BYTES"<< endl;
+        cout << "THE ELEMENT AT arr[" << i << "] : " << p[i] << " ,IT'S LOCATION IS : " << &p[i] << " AND IT'S SIZE IS : " << sizeof(p[i]) << " BYTES" << endl;
         //octaxor
         sum+=p[i];
         cout << "SUM OF ELEMENTS SO FAR IS : " << sum << " AND IT'S LOCATION " << &sum << endl;
