@@ -15,21 +15,21 @@ public:
         return c;
     }
     double inverse() {
-        float temp;
+        double temp;
         temp = a;
         a = b;
         b = temp;
         d = convert();
         return d;
     }
-    void print();
+
+    void print() {
+        cout << "NUMERATOR : "<< a <<"\nDENOMINATOR : "<< b << endl;
+        //octaxor
+        cout << "RATIO : "<< a <<" / "<< b << endl;
+        cout << "DOUBLE VALUE : " << convert() << endl;
+    }
 };
-void Ratio :: print() {
-    cout << "NUMERATOR : "<< a <<"\nDENOMINATOR : "<< b << endl;
-    //octaxor
-    cout << "RATIO : "<< a <<" / "<< b << endl;
-    cout << "DOUBLE VALUE : " << convert() << endl;
-}
 int main() {
 
     Ratio r;
