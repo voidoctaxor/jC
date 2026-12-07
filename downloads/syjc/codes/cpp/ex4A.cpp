@@ -37,7 +37,7 @@ public:
 };
 
 int main () {
-    Ratio();
+    Ratio obj;
     Ratio(9);
     Ratio(22,7);
 
