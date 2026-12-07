@@ -15,9 +15,10 @@ public:
         cout<<"NUMERATOR / DENOMINATOR : "<< num << " / " << den << endl;
     }
 
-    Ratio(int num) {
+    Ratio(int a) {
         //octaxor
-        cout << "\nFOR ONE PARAMETER CONSTUCTOR" << endl;
+        num = a;
+        cout << "\nFOR ONE PARAMETER CONSTRUCTOR" << endl;
         den = 1;
         cout << "FRACTIONAL EQUIVALENT" << endl;
         //octaxor
@@ -25,7 +26,7 @@ public:
     }
 
     Ratio(int a,int b) {
-        cout << "\nFOR TWO PARAMETER CONSTUCTOR" << endl;
+        cout << "\nFOR TWO PARAMETER CONSTRUCTOR" << endl;
         num = a;
         den = b;
         cout << "FRACTIONAL EQUIVALENT" << endl;
