@@ -11,10 +11,10 @@ public:
     }
     //octaxor
     void status() {
-        cout<<"OBJECT IS ALIVE"<<endl;
+        cout<<"NOW OBJECT IS ALIVE"<<endl;
     }
     ~Ratio() {
-        cout<<"OBJECT IS DEAD"<<endl;
+        cout<<"OBJECT DIES"<<endl;
     }
 };
 int main() {
